@@ -32,20 +32,6 @@ should not be considered a replacement for professional medical advice.
 -   **Frontend:** JavaScript, HTML, CSS\
 -   **API:** Django REST API for chatbot interaction
 
-------------------------------------------------------------------------
-
-## 📂 Project Structure
-
-    medical-chatbot/
-    │── chatbot/               # Django app for chatbot logic
-    │   ├── views.py           # API endpoints
-    │   ├── models.py          # Conversation history storage
-    │   ├── chat_response.py   # ChatResponse class (LLM integration)
-    │── templates/             # Frontend HTML files
-    │── static/                # JS/CSS files for chatbot UI
-    │── manage.py              # Django project entrypoint
-    │── requirements.txt       # Python dependencies
-    │── README.md              # Project documentation
 
 ------------------------------------------------------------------------
 
